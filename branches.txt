@@ -5,6 +5,7 @@
   ftxui
   http-server
   llms
+  qt6
   raylib-cpp
   sfml3
   sfml3-imagini-externe-api
